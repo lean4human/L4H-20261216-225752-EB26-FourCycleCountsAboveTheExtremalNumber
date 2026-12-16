@@ -13,28 +13,28 @@
     "proposition": {
       "kind": "open-question",
       "state": "preparing",
-      "target_digest": "583b2b813d69cd2eedcb8a92f8f582b13d40a2589049246d94195167efc91e68",
+      "target_digest": "0fd9ba180418e5f17bccc828abe29682749e883a23ff5a39c9a400e4180a4865",
       "source": {
-        "revision": "5bf4e6e43800c7c0f562268c10015696d7451aef",
+        "revision": "0b140c11c8f64b2c03edd023e1cf851c83c6b9e0",
         "path": "README.md",
-        "sha256": "2f0b0f709dc1527a9aad5d9a29b96c3a33f7e2aaf5620ce1bc789dc321710686",
+        "sha256": "0a1a68f6223ff3abb0718996778ad0f4735cef5c9a542a491cd5fa064849681d",
         "authors": [
           "Paul Erdős",
           "Miklós Simonovits"
         ],
-        "locator": "Section 7, printed page 86, in the paragraph beginning “In a paper Simonovits and I investigated the following question”. The conjecture there gives a square-root lower bound at the first edge count that forces a four-cycle.",
-        "prior_credit": "Erdős and Simonovits posed the conjecture. He, Ma, and Yang established the square-root bound on an infinite sequence of graph orders and determined the exact minimum on that sequence."
+        "locator": "Conjecture 42, page 10 of the author’s copy, under “Turán numbers”. It states the two-copy bound for large graphs with one edge above the four-cycle extremal number.",
+        "prior_credit": "Erdős and Simonovits are credited with the conjecture in Chung’s survey. The lower bound of He, Ma, and Yang implies the two-copy guarantee on an infinite sequence of graph orders."
       },
       "reading": {
         "en": {
-          "statement": "Is there a real constant $c>0$ and an integer $N\\ge 1$ such that for every integer $n\\ge N$ and every graph $G$ on $n$ vertices with $|E(G)|>\\mathrm{ex}(n,C_4)$, the number of four-cycles satisfies\n$$N_4(G)\\ge c\\sqrt n\\;?$$\nThe same constant must work for every such $n$ and $G$.",
-          "title": "Erdős–Simonovits square-root lower bound for four-cycles above the extremal number",
-          "value": "The formulation makes the first edge count above the extremal number precise and fixes how to count four-cycles. It exposes the uniformity required of the square-root lower bound."
+          "statement": "Is there an integer $N\\ge 1$ such that for every integer $n\\ge N$ and every graph $G$ on $n$ vertices with $|E(G)|>\\mathrm{ex}(n,C_4)$, the number of four-cycles satisfies\n$$N_4(G)\\ge 2\\;?$$",
+          "title": "Erdős–Simonovits conjecture on two four-cycles above the extremal number",
+          "value": "This gives a precise statement of Chung’s Conjecture 42. It fixes the edge threshold and the distinction between two cyclic edge sets on the same four vertices."
         },
         "zh": {
-          "statement": "是否存在实常数 $c>0$ 和整数 $N\\ge 1$，使得对每个整数 $n\\ge N$ 和每个满足 $|E(G)|>\\mathrm{ex}(n,C_4)$ 的 $n$ 顶点图 $G$，都有\n$$N_4(G)\\ge c\\sqrt n\\;?$$\n同一个常数须适用于所有这样的 $n$ 和 $G$。",
-          "title": "边数超过四圈极值时的四圈数平方根下界（Erdős–Simonovits 猜想）",
-          "value": "形式化明确了边数刚超过极值时的条件，以及四圈的计数方式。它也写清了平方根下界中的常数须统一适用于所有充分大的顶点数和相应的图。"
+          "statement": "是否存在整数 $N\\ge 1$，使得对每个整数 $n\\ge N$ 和每个满足 $|E(G)|>\\mathrm{ex}(n,C_4)$ 的 $n$ 顶点图 $G$，都有\n$$N_4(G)\\ge 2\\;?$$",
+          "title": "边数超过四圈极值时的两个四圈下界（Erdős–Simonovits 猜想）",
+          "value": "把 Chung 列出的猜想 42 写成精确命题，明确边数门槛，并允许同一组四个顶点上的两个不同四圈分别计数。"
         }
       }
     }
